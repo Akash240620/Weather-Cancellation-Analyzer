@@ -1,0 +1,9 @@
+Key Findings and Quantified Insight
+
+The analysis covered 1,561 bookings in Goa and Manali with check-in dates in 2024, enriched using historical weather data from the Open-Meteo API.
+
+The combined cancellation and no-show rate was 33.7% on heavy-rain days, compared with **25.6% on normal days, a difference of 8.1 percentage points (p=0.007). Goa showed a stronger difference (+13.1 pp) than Manali (+2.2 pp). However, after adjusting for city and month, the rainfall difference reduced to +3.0 pp (p=0.414). Extreme temperatures showed no meaningful difference (25.4% versus 25.6%). Cancelled/no-show bookings represented 31.8% of heavy-rain booked value versus 25.1% on normal days, with a descriptive benchmark difference of INR 645,551.
+
+Key Insight: Heavy rainfall is associated with higher cancellation and no-show rates, particularly in Goa and among bookings made within 7 days of check-in (+13.0 pp). However, seasonality explains part of the observed difference.
+
+Limitation: These results show association, not causation. Other factors, including seasonality, booking channel and lead time, may influence outcomes. The financial benchmark is not an estimate of actual recoverable revenue.

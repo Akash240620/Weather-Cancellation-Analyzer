@@ -1,0 +1,15 @@
+ALL     heavy_rain   not-completed: 33.7% (n=285) vs 25.6% (n=1062) | diff +8.1 pp, 95% CI [+2.0, +14.2], p=0.007
+ALL     extreme_temp not-completed: 25.4% (n=323) vs 25.6% (n=1062) | diff -0.2 pp, 95% CI [-5.6, +5.2], p=0.935
+Goa     heavy_rain   not-completed: 40.4% (n=156) vs 27.3% (n=605) | diff +13.1 pp, 95% CI [+4.6, +21.6], p=0.001
+Goa     extreme_temp not-completed: 25.1% (n=171) vs 27.3% (n=605) | diff -2.1 pp, 95% CI [-9.5, +5.3], p=0.579
+Manali  heavy_rain   not-completed: 25.6% (n=129) vs 23.4% (n=457) | diff +2.2 pp, 95% CI [-6.3, +10.6], p=0.610
+Manali  extreme_temp not-completed: 25.7% (n=152) vs 23.4% (n=457) | diff +2.2 pp, 95% CI [-5.7, +10.2], p=0.574
+ALL     heavy_rain   SEASON-ADJUSTED (within city-month): diff +3.0 pp, 95% CI [-4.2, +10.2], p=0.414, n=783
+ALL     extreme_temp SEASON-ADJUSTED (within city-month): diff -0.2 pp, 95% CI [-6.2, +5.8], p=0.945, n=1065
+RAIN | short lead (<= 7d): 36.7% (n=98) vs 23.8% (n=362) | diff +13.0 pp, 95% CI [+2.5, +23.5], p=0.010
+RAIN | long lead  (> 7d): 32.1% (n=187) vs 26.6% (n=700) | diff +5.5 pp, 95% CI [-1.9, +13.0], p=0.135
+Money | heavy-rain days: booked INR 9,660,693; realized INR 6,590,800; cancelled/no-show booking value INR 3,069,893 (31.8% of booked value)
+Money | normal days: booked INR 57,142,984; realized INR 42,803,009; cancelled/no-show booking value INR 14,339,975 (25.1% of booked value)
+Money | benchmark comparison: heavy-rain non-completed-value rate is +6.7 pp versus normal days. Applying the normal-day rate to heavy-rain booked value gives a descriptive benchmark difference of INR 645,551; this is not a causal estimate of recoverable revenue.
+
+Across 1561 Goa/Manali bookings checking in during 2024, 33.7% of guests arriving on heavy-rain days (>= 15.6 mm) cancelled or no-showed, versus 25.6% on normal days (8.1 points higher). On extreme-temperature days (a city's hottest or coldest 10%) the rate was 25.4% (-0.2 points, not clearly different from chance). Rain mostly falls in certain months, so I also compared days within the same month, which gives a rain gap of +3.0 points (p=0.41), a check the bookings data alone could never make. In money terms, cancelled/no-show bookings represented 31.8% of heavy-rain booked value versus 25.1% on normal days. Applying the normal-day rate to heavy-rain booked value gives a descriptive benchmark difference of INR 645,551, not a causal estimate of recoverable revenue.
